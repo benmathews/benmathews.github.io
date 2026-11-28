@@ -13,5 +13,7 @@ My hiking book recommended Lake Blanche as a pretty and close hike. It *was* pre
 
 I could not get to the trail head until 5:30 so hiked up as the sun set. The fall colors were in full display as I hiked up between the high, narrow canyon walls. I got a beautiful view of the Salt Lake Valley, the Salt Lake, and the setting sun beyond it all framed by the canyon walls. I arrived at the lake at twilight and rested against a bolder for a couple minutes admiring the view before heading back down. I was treated to the same view of Salt Lake, this time in twinkling lights as the last bits of sunlight disappeared.
 
-https://web.archive.org/web/20090213185718/http://utahpictures.com:80/LakeBlanche.php
-https://web.archive.org/web/20090520184031/http://www.climb-utah.com:80/WM/blanche.htm
+More about the hike:
+
+- [Lake Blanche photos](https://web.archive.org/web/20090213185718/http://utahpictures.com:80/LakeBlanche.php), on UtahPictures.com (archived copy)
+- [Lake Blanche trail guide](https://web.archive.org/web/20090520184031/http://www.climb-utah.com:80/WM/blanche.htm), on Climb-Utah.com (archived copy)

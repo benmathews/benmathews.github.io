@@ -11,15 +11,15 @@ I taught a lesson on "Protecting yourself and your family from pornography" toda
 
 ## Resources
 
-- http://combatingpornography.org
-- https://web.archive.org/web/20080614224744/http://www.lightedcandle.org:80/
-- https://web.archive.org/web/20090514175845/https://tech.lds.org/wiki/index.php/Family_Safety
+- [Combating Pornography](https://web.archive.org/web/20170810223407/http://www.combatingpornography.org:80/) (archived copy)
+- [Lighted Candle Society](https://web.archive.org/web/20080614224744/http://www.lightedcandle.org:80/) (archived copy)
+- [Family Safety, on the LDS Tech wiki](https://web.archive.org/web/20090514175845/https://tech.lds.org/wiki/index.php/Family_Safety) (archived copy)
 - A Parents Guide (on lds.org)
 
 ## Internet Filters
 
-- https://web.archive.org/web/20090524065118/http://www1.k9webprotection.com:80/
-- http://opendns.com
+- [K9 Web Protection](https://web.archive.org/web/20090524065118/http://www1.k9webprotection.com:80/) (archived copy)
+- [OpenDNS](https://www.opendns.com/)
 
 ## Lesson Notes
 
@@ -233,7 +233,7 @@ Words you don't want to read
 
 Filters available
 
-http://www.techsupportalert.com/best-free-spam-filter-for-the-average-user.htm
+[Best free spam filter for the average user](https://www.techsupportalert.com/best-free-spam-filter-for-the-average-user.html), from Tech Support Alert
 
 ### Advertisements
 
