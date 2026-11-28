@@ -12,11 +12,6 @@ I'm Ben Mathews. I live in Utah with my wife, Sonia. We have four children, two 
 
 ## Where I come from
 
-<figure class="side">
-  <img src="/images/about/mission.jpg" width="342" height="663" alt="Ben as a young missionary in a white shirt and tie" />
-  <figcaption>A missionary in Colorado.</figcaption>
-</figure>
-
 I was born in Provo, Utah, which technically makes me a BYU baby. I remember none of it. I grew up in Toledo, a small mill town on the Oregon coast where my dad taught elementary school. The Oregon coast still has part of my heart: the rain, the green hills, the paper mill on the river, and the cross-country runs that started a lifelong habit.
 
 I was always a nerd. I studied computer science at Ricks College, served a mission for The Church of Jesus Christ of Latter-day Saints in Colorado, and came home to finish my degree at BYU.
