@@ -1,0 +1,75 @@
+---
+import PostList from '../../components/PostList.astro';
+import TagList from '../../components/TagList.astro';
+import Base from '../../layouts/Base.astro';
+import { getPosts, yearOf } from '../../lib';
+
+const posts = await getPosts();
+const years = [...new Set(posts.map((p) => yearOf(p.data.pubDate)))];
+const tagCounts = new Map<string, number>();
+for (const p of posts) for (const t of p.data.tags) tagCounts.set(t, (tagCounts.get(t) ?? 0) + 1);
+const tags = [...tagCounts].sort((a, b) => b[1] - a[1]).map(([t]) => t);
+---
+
+<Base title="Blog" description="Every post, newest first.">
+	<p class="eyebrow">The journal</p>
+	<h1>Blog</h1>
+	<p class="lede">{posts.length} posts on family, faith, fitness, the outdoors, and ideas, going back to 2001.</p>
+
+	<div class="filters">
+		<TagList tags={tags} counts={tagCounts} />
+		<nav class="years" aria-label="Jump to year">
+			{years.map((y) => <a href={`#y${y}`}>{y}</a>)}
+		</nav>
+	</div>
+
+	{
+		years.map((year) => (
+			<section class="year">
+				<h2 id={`y${year}`}>{year}</h2>
+				<PostList posts={posts.filter((p) => yearOf(p.data.pubDate) === year)} showYear={false} />
+			</section>
+		))
+	}
+</Base>
+
+<style>
+	.filters {
+		display: grid;
+		gap: 1rem;
+		margin: 1.75rem 0 1rem;
+		padding: 1.1rem 1.25rem;
+		background: var(--surface);
+		border: 1px solid var(--rule);
+		border-radius: var(--radius);
+	}
+	.years {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.25rem 0.9rem;
+		font-size: 0.85rem;
+		padding-top: 0.9rem;
+		border-top: 1px solid var(--rule);
+	}
+	.years a {
+		color: var(--muted);
+		text-decoration: none;
+	}
+	.years a:hover {
+		color: var(--accent);
+	}
+	.year h2 {
+		display: flex;
+		align-items: baseline;
+		gap: 1rem;
+		font-size: 2rem;
+		color: var(--accent);
+		margin: 2.75rem 0 0.5rem;
+	}
+	.year h2::after {
+		content: '';
+		flex: 1;
+		height: 1px;
+		background: var(--rule);
+	}
+</style>

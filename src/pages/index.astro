@@ -1,0 +1,176 @@
+---
+import PostCard from '../components/PostCard.astro';
+import PostList from '../components/PostList.astro';
+import Base from '../layouts/Base.astro';
+import { getPosts } from '../lib';
+
+const posts = await getPosts();
+const [first, second, ...rest] = posts;
+const doors = [
+	{ href: '/blog/', title: 'Blog', text: `${posts.length} posts since 2001`, color: 'var(--c-sky)' },
+	{ href: '/faith/', title: 'Testimony', text: 'What I believe and why', color: 'var(--c-gold)' },
+	{ href: '/resume/', title: 'Resume', text: 'Principal software engineer', color: 'var(--c-pine)' },
+	{ href: '/about/', title: 'About', text: 'Who I am', color: 'var(--c-slate)' },
+];
+---
+
+<Base wide>
+	<section class="hero" slot="hero">
+		<picture>
+			<source
+				type="image/webp"
+				srcset="/images/site/muley-twist-1200.webp 1200w, /images/site/muley-twist-2400.webp 2400w"
+				sizes="100vw"
+			/>
+			<img
+				src="/images/site/muley-twist-1200.jpg"
+				srcset="/images/site/muley-twist-1200.jpg 1200w, /images/site/muley-twist-2400.jpg 2400w"
+				sizes="100vw"
+				alt="Slickrock and juniper above a wide desert valley, with the Henry Mountains on the horizon"
+				fetchpriority="high"
+			/>
+		</picture>
+		<div class="wrap wide hero-text">
+			<h1>Hi, I'm Ben Mathews.</h1>
+			<p>Husband, father, engineer, and hiker, writing from Utah since 2001.</p>
+		</div>
+		<p class="credit">Muley Twist, Capitol Reef · October 2015</p>
+	</section>
+
+	<nav class="doors" aria-label="Sections">
+		{
+			doors.map((d) => (
+				<a href={d.href} style={`--c: ${d.color}`}>
+					<strong>{d.title}</strong>
+					<span>{d.text}</span>
+				</a>
+			))
+		}
+	</nav>
+
+	<h2 class="section-title">Latest writing</h2>
+	<div class="featured">
+		{first && <PostCard post={first} />}
+		{second && <PostCard post={second} />}
+	</div>
+
+	<h2 class="section-title">More from the journal</h2>
+	<PostList posts={rest.slice(0, 6)} />
+	<p class="more"><a class="button" href="/blog/">All {posts.length} posts →</a></p>
+</Base>
+
+<style>
+	.hero {
+		position: relative;
+		display: flex;
+		align-items: flex-end;
+		min-height: clamp(18rem, 42vw, 30rem);
+		overflow: hidden;
+		color: #fff;
+		background: #2c3c37;
+	}
+	.hero picture,
+	.hero img {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+	}
+	.hero img {
+		object-fit: cover;
+		object-position: center 40%;
+	}
+	.hero::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+		background: linear-gradient(180deg, rgb(15 30 25 / 0.05) 35%, rgb(15 30 25 / 0.78) 100%);
+	}
+	.hero-text {
+		position: relative;
+		z-index: 1;
+		padding-bottom: 5.5rem;
+	}
+	.hero h1 {
+		color: #fff;
+		margin: 0 0 0.35rem;
+		text-shadow: 0 2px 18px rgb(0 0 0 / 0.35);
+	}
+	.hero-text p {
+		margin: 0;
+		font-size: 1.2rem;
+		color: rgb(255 255 255 / 0.9);
+		max-width: 34rem;
+	}
+	.credit {
+		position: absolute;
+		z-index: 1;
+		right: 1rem;
+		bottom: 0.6rem;
+		margin: 0;
+		font-family: var(--sans);
+		font-size: 0.72rem;
+		color: rgb(255 255 255 / 0.75);
+	}
+	.doors {
+		position: relative;
+		z-index: 2;
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+		gap: 1rem;
+		margin-top: -6.75rem;
+	}
+	.doors a {
+		display: block;
+		padding: 1.1rem 1.25rem;
+		background: var(--surface);
+		border: 1px solid var(--rule);
+		border-top: 4px solid var(--c);
+		border-radius: var(--radius);
+		box-shadow: var(--shadow);
+		color: var(--text);
+		text-decoration: none;
+		transition:
+			transform 0.15s,
+			box-shadow 0.15s;
+	}
+	.doors a:hover {
+		transform: translateY(-3px);
+		color: var(--text);
+	}
+	.doors strong {
+		display: block;
+		font-family: var(--display);
+		font-size: 1.3rem;
+		font-weight: 600;
+		color: var(--c);
+	}
+	.doors span {
+		display: block;
+		font-family: var(--sans);
+		font-size: 0.85rem;
+		line-height: 1.4;
+		color: var(--muted);
+	}
+	.featured {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+		gap: 1.25rem;
+	}
+	.more {
+		margin-top: 2rem;
+	}
+	@media (max-width: 40rem) {
+		.hero-text {
+			padding-bottom: 4.5rem;
+		}
+		.doors {
+			margin-top: -3.5rem;
+			grid-template-columns: 1fr 1fr;
+			gap: 0.75rem;
+		}
+		.doors a {
+			padding: 0.85rem 1rem;
+		}
+	}
+</style>
