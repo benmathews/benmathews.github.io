@@ -26,7 +26,7 @@ Smart-home and security platform serving about 2.5 million homes: 360 platform r
 
 #### Principal Software Engineer · *December 2022 – present*
 
-- **Set the platform's technical direction.** Write and review the architecture RFCs that decide how the platform evolves: ingress and gateways, feature flags, caching, and API response standards. An influential member of the company's feature-flag working group.
+- **Set the platform's technical direction.** Write and review the architecture RFCs that decide how the platform evolves: ingress and gateways, feature flags, caching, and API response standards. A member of the company's feature-flag working group.
 - **Lead the platform's largest migrations.** I design the approach, do the hard groundwork, and lay out a clear path so teammates can carry the work through. These changes reach every team on the platform.
   - **Retiring a legacy message-type library** that was embedded in everything: persisted data, gRPC contracts, and internal interfaces across 118 repositories. Designed a phased migration that protects data integrity and lets services move independently.
   - **Moving from Kubernetes Ingress to Gateway API** across the test, beta, and production clusters: architecture record, shadow gateways, phased traffic shifting, and rehearsed rollback, with the team now completing the cutover.
