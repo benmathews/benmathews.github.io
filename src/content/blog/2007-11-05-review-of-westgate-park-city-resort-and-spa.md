@@ -3,7 +3,7 @@ title: "Review of Westgate Park City Resort and Spa"
 slug: review-of-westgate-park-city-resort-and-spa
 pubDate: 2007-11-05T19:15:16.000Z
 description: "I have always been curious about the time-share idea. At the local county fair this summer, Westgate had a booth and for $20 and a 90-minute sales pitch, I…"
-tags: ["travel & outdoors"]
+tags: ["travel & outdoors", "economics & finance", "Utah"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

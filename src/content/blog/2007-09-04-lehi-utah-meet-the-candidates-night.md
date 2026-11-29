@@ -3,7 +3,7 @@ title: "Lehi, Utah Meet-The-Candidates night"
 slug: lehi-utah-meet-the-candidates-night
 pubDate: 2007-09-05T05:12:17.000Z
 description: "I attended the meet-the-candidates night tonight and got to meet most of the candidates. I recently moved to Lehi, so do not have a good grasp of the issues…"
-tags: ["politics & society"]
+tags: ["politics & society", "elections", "Lehi"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

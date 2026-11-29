@@ -3,7 +3,7 @@ title: "System Notes - My favorite mercurial extensions"
 slug: system-notes-my-favorite-mercurial-extensions
 pubDate: 2009-08-20T22:52:27.000Z
 description: "There is a lot that the base Mercurial can do, but a robust extension mechanism allows all kinds of nice enhancements. We use BigFiles, and Forest, but…"
-tags: ["technology"]
+tags: ["technology", "version control"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

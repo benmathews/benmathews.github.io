@@ -3,7 +3,7 @@ title: "Jimmer Fredette gets the anti star treatment"
 slug: jimmer-fredette-gets-the-anti-star-treatment
 pubDate: 2011-02-15T15:18:23.000Z
 description: "A Herald Extra column says Jimmer gets few foul calls. Free throw rate tells a different story: he ranks 17th in the Mountain West."
-tags: ["politics & society"]
+tags: ["books & ideas", "sports", "BYU"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

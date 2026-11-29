@@ -3,7 +3,7 @@ title: "Protecting yourself and your family against pornography"
 slug: protecting-yourself-and-your-family-against-pornography
 pubDate: 2010-10-11T00:45:15.000Z
 description: "I taught a lesson on \"Protecting yourself and your family from pornography\" today at church. Below are the resources I handed out and my lesson notes.…"
-tags: ["faith"]
+tags: ["faith", "family", "talks & lessons", "media & morality", "parenting"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

@@ -3,7 +3,7 @@ title: "Lake Blanche"
 slug: lake-blanche
 pubDate: 2008-10-19T21:31:20.000Z
 description: "I have not been able to go for a hike in a while. Yesterday, I needed to scratch the itch. Sonia was busy until late afternoon and my normal hiking…"
-tags: ["travel & outdoors"]
+tags: ["travel & outdoors", "hiking", "Utah"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

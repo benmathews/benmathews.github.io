@@ -3,7 +3,7 @@ title: "Merry Christmas ... a little late"
 slug: merry-christmas-a-little-late
 pubDate: 2008-01-30T01:22:39.000Z
 description: "January 2008 Friends and Family, Although it is a little late to wish you Merry Christmas, we love you and want to let you know how we are doing. 2007 was a…"
-tags: ["family"]
+tags: ["family", "christmas letters", "Sonia", "Katrina", "Sam", "Sarah", "Lehi", "road trips"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

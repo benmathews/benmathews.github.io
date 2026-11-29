@@ -3,7 +3,7 @@ title: "Family Graph"
 slug: family-graph
 pubDate: 2007-09-23T14:52:35.000Z
 description: "Last night I was reading \" Family Wealth--Keeping It in the Family \" book. It suggested how complex a set of family relationships is and that drawing a…"
-tags: ["family"]
+tags: ["family", "books & ideas"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

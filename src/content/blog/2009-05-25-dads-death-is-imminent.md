@@ -3,7 +3,7 @@ title: "Dad's death is imminent"
 slug: dads-death-is-imminent
 pubDate: 2009-05-26T05:02:18.000Z
 description: "My Dad has terminal cancer. I’ve known of this for a while and thought I’d done my grieving. Mom told me today that he is in the end stages of life and will…"
-tags: ["family"]
+tags: ["family", "Dad", "grief"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

@@ -3,7 +3,7 @@ title: "Mormon women can do it all -- 'in sequence'"
 slug: mormon-women-can-do-it-all-in-sequence
 pubDate: 2009-04-28T15:32:24.000Z
 description: "Tiffany Gee Lewis wrote a beautiful essay on motherhood and the sacrifices it requires. The entire piece is worth reading, but I'll excerpt its conclusion…"
-tags: ["faith"]
+tags: ["faith", "family", "motherhood"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

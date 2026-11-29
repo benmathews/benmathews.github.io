@@ -3,7 +3,7 @@ title: "Fatherhood - sacred responsibility and how to do it"
 slug: fatherhood-sacred-responsibility-and-how-to-do-it
 pubDate: 2008-07-14T04:28:10.000Z
 description: "I am responsible for occasionally teaching a group of men at church. Last Sunday was my turn. I prepared a lesson on fatherhood and leading or presiding in…"
-tags: ["faith", "family"]
+tags: ["faith", "family", "talks & lessons", "parenting"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

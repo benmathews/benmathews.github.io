@@ -3,7 +3,7 @@ title: "2010 Midterm Elections"
 slug: 2010-midterm-elections
 pubDate: 2010-10-23T04:00:36.000Z
 description: "The last two years have been incredibly destructive to our economic freedom and national debt load. President Bush's actions at the end of his term…"
-tags: ["politics & society"]
+tags: ["politics & society", "elections", "Utah"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

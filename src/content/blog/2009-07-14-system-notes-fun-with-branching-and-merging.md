@@ -3,7 +3,7 @@ title: "System Notes - Fun with branching and merging"
 slug: system-notes-fun-with-branching-and-merging
 pubDate: 2009-07-14T14:03:03.000Z
 description: "Note: My company recently started using Mercurial. I wrote this article to provide some education on the value of branches. There have been some emails…"
-tags: ["technology"]
+tags: ["technology", "version control"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

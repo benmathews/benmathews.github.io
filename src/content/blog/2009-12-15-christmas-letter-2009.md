@@ -3,7 +3,7 @@ title: "Christmas Letter 2009"
 slug: christmas-letter-2009
 pubDate: 2009-12-16T02:08:34.000Z
 description: "Dear Family and Friends, We hope that this letter finds you and yours healthy and happy at the end of another busy year. 2009 has been an eventful year for…"
-tags: ["family"]
+tags: ["family", "christmas letters", "Sonia", "Katrina", "Sam", "Sarah", "Dad"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

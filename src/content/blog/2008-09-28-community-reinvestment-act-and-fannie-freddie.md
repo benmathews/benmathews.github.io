@@ -3,7 +3,7 @@ title: "Community Reinvestment Act and Fannie/Freddie"
 slug: community-reinvestment-act-and-fannie-freddie
 pubDate: 2008-09-28T23:00:34.000Z
 description: "The housing problems the US market is facing right now have been apparent for several years. I thought I understood the root cause as a historic change in…"
-tags: ["economics & finance", "politics & society"]
+tags: ["economics & finance", "politics & society", "housing"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

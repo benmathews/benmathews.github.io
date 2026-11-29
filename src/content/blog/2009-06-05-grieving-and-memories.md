@@ -3,7 +3,7 @@ title: "Grieving and memories"
 slug: grieving-and-memories
 pubDate: 2009-06-06T05:39:05.000Z
 description: "Gary Mathews obituary Dad died on Friday, May 29 after a long three and a half year struggle with cancer and a brain injury. I’ve known that he was dying…"
-tags: ["family"]
+tags: ["family", "Dad", "Mom", "grief"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

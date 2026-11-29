@@ -3,7 +3,7 @@ title: "Vacation homes - a good investment?"
 slug: vacation-homes-a-good-investment
 pubDate: 2008-08-29T18:54:38.000Z
 description: "My wife and I debated purchasing a vacation home for a number of years. We eventually decided not to because we did not want to be tied to vacationing in a…"
-tags: ["economics & finance"]
+tags: ["economics & finance", "housing"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

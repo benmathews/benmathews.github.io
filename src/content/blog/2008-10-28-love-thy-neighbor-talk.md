@@ -3,7 +3,7 @@ title: "Love thy Neighbor talk"
 slug: love-thy-neighbor-talk
 pubDate: 2008-10-28T20:08:26.000Z
 description: "1) Purpose I want to encourage greater unity in the ward and love for those not in the ward 2) Good morning, preparing a talk is horribly damaging to ones…"
-tags: ["faith"]
+tags: ["faith", "talks & lessons"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

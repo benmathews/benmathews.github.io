@@ -3,7 +3,7 @@ title: "Alpha and Omega"
 slug: alpha-and-omega
 pubDate: 2009-02-08T00:19:47.000Z
 description: "I recently purchased Jeffrey R. Holland's However Long & Hard The Road , a collection of religious essays. In it Holland discusses Jesus Christ's statement…"
-tags: ["faith"]
+tags: ["faith", "books & ideas", "Jesus Christ"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

@@ -3,7 +3,7 @@ title: "Doing your Duty"
 slug: doing-your-duty
 pubDate: 2010-07-11T23:32:02.000Z
 description: "I was asked to speak in church today on \"Doing your Duty\". Here is what I prepared and presented. Intro/Definition of Duty “I love and cherish the noble…"
-tags: ["faith"]
+tags: ["faith", "talks & lessons"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

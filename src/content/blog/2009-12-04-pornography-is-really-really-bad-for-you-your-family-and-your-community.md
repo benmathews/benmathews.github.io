@@ -3,7 +3,7 @@ title: "Pornography is really, really bad for you, your family, and your communi
 slug: pornography-is-really-really-bad-for-you-your-family-and-your-community
 pubDate: 2009-12-04T15:43:06.000Z
 description: "We have been told by church leaders, sociologists, biologists, and family researchers for years how detrimental pornography is to an individual, his family,…"
-tags: ["faith"]
+tags: ["faith", "family", "media & morality"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

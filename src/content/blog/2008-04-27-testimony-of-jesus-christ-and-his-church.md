@@ -3,7 +3,7 @@ title: "Testimony of Jesus Christ and His church"
 slug: testimony-of-jesus-christ-and-his-church
 pubDate: 2008-04-28T03:26:08.000Z
 description: "Elder M Russell Ballard has spoken recently on sharing positive and accurate information about The Church of Jesus Christ of Latter-Day Saints. He said in…"
-tags: ["faith"]
+tags: ["faith", "Jesus Christ"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

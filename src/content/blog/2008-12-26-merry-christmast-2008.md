@@ -3,7 +3,7 @@ title: "Merry Christmast 2008"
 slug: merry-christmast-2008
 pubDate: 2008-12-26T11:51:53.000Z
 description: "Dear Family and Friends, Here it is Christmas night and I haven't written a letter yet. 2007 was so busy that Sonia and I intentionally slowed down this…"
-tags: ["family"]
+tags: ["family", "christmas letters", "Sonia", "Katrina", "Sam", "Sarah"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---

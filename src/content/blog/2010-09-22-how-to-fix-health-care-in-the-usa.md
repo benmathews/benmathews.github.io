@@ -3,7 +3,7 @@ title: "How to fix health care in the USA"
 slug: how-to-fix-health-care-in-the-usa
 pubDate: 2010-09-23T02:57:33.000Z
 description: "My brother sent me this report which states that 8% of our medical costs are to pay for uninsured patients health care. He commented: I had never thought of…"
-tags: ["politics & society"]
+tags: ["politics & society", "economics & finance"]
 source: mathews2000.com (2001–2011)
 draft: false
 ---
