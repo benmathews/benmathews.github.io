@@ -1,0 +1,121 @@
+---
+// Attachments and reader comments recovered from the old Drupal database
+// (see legacy/DREAMHOST-INVENTORY.md). Keyed by post slug.
+import extras from '../data/legacy-extras.json';
+import { formatDate } from '../lib';
+
+interface Attachment {
+	path: string;
+	name: string;
+	kind: 'image' | 'file';
+}
+interface Comment {
+	author: string;
+	date: string;
+	paragraphs: string[];
+}
+
+interface Props {
+	slug: string;
+}
+const entry = (extras as Record<string, { attachments: Attachment[]; comments: Comment[] }>)[Astro.props.slug];
+const images = entry?.attachments.filter((a) => a.kind === 'image') ?? [];
+const files = entry?.attachments.filter((a) => a.kind === 'file') ?? [];
+const comments = entry?.comments ?? [];
+---
+
+{
+	images.length > 0 && (
+		<div class="gallery">
+			{images.map((a) => (
+				<a href={a.path}>
+					<img src={a.path} alt={a.name} loading="lazy" />
+				</a>
+			))}
+		</div>
+	)
+}
+
+{
+	files.length > 0 && (
+		<aside class="downloads">
+			<p class="meta">Attachments</p>
+			<ul>
+				{files.map((a) => (
+					<li>
+						<a href={a.path} download>
+							{a.name}
+						</a>
+					</li>
+				))}
+			</ul>
+		</aside>
+	)
+}
+
+{
+	comments.length > 0 && (
+		<section class="comments">
+			<h2>Comments</h2>
+			<p class="meta">Left on the original site. Comments are closed.</p>
+			{comments.map((c) => (
+				<article class="comment">
+					<p class="meta">
+						<strong>{c.author}</strong> · {formatDate(new Date(c.date))}
+					</p>
+					{c.paragraphs.map((p) => (
+						<p>{p}</p>
+					))}
+				</article>
+			))}
+		</section>
+	)
+}
+
+<style>
+	.gallery {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+		gap: 0.75rem;
+		margin: 1.5rem 0;
+	}
+	.gallery img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		max-height: 18rem;
+		object-fit: cover;
+		border-radius: 4px;
+		border: 1px solid var(--rule);
+		background: #fff;
+	}
+	.downloads {
+		font-family: var(--sans);
+		font-size: 0.9rem;
+		background: var(--surface);
+		border: 1px solid var(--rule);
+		border-radius: 6px;
+		padding: 0.75rem 1.25rem;
+		margin: 1.5rem 0;
+	}
+	.downloads p {
+		margin: 0 0 0.25rem;
+	}
+	.downloads ul {
+		margin: 0;
+		padding-left: 1.25rem;
+	}
+	.comments {
+		margin-top: 3rem;
+	}
+	.comment {
+		padding: 0.75rem 0;
+		border-top: 1px solid var(--rule);
+	}
+	.comment p {
+		margin: 0 0 0.5rem;
+	}
+	.comment .meta {
+		margin-bottom: 0.35rem;
+	}
+</style>

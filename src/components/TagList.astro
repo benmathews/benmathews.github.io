@@ -1,0 +1,23 @@
+---
+import { tagSlug, topicColor } from '../lib';
+interface Props {
+	tags: string[];
+	counts?: Map<string, number>;
+}
+const { tags, counts } = Astro.props;
+---
+
+{
+	tags.length > 0 && (
+		<ul class="tags">
+			{tags.map((t) => (
+				<li>
+					<a class="tag" href={`/tags/${tagSlug(t)}/`} style={`--c: ${topicColor(t)}`}>
+						{t}
+						{counts?.get(t) && <span class="count">{counts.get(t)}</span>}
+					</a>
+				</li>
+			))}
+		</ul>
+	)
+}

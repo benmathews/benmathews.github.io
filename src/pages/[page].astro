@@ -1,0 +1,39 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import PostList from '../components/PostList.astro';
+import Base from '../layouts/Base.astro';
+import { formatDate, getPosts, type Post } from '../lib';
+
+export async function getStaticPaths() {
+	const pages = await getCollection('pages');
+	const posts = await getPosts();
+	return pages.map((page) => ({
+		params: { page: page.id },
+		// A page named after a tag (e.g. "faith") also lists that tag's posts.
+		props: { page, related: posts.filter((p) => p.data.tags.includes(page.id)) },
+	}));
+}
+
+interface Props {
+	page: CollectionEntry<'pages'>;
+	related: Post[];
+}
+const { page, related } = Astro.props;
+const { Content } = await render(page);
+---
+
+<Base title={page.data.title} description={page.data.description}>
+	<h1>{page.data.title}</h1>
+	{page.data.updatedDate && <p class="meta">Updated {formatDate(page.data.updatedDate)}</p>}
+	<div class="prose">
+		<Content />
+	</div>
+	{
+		related.length > 0 && (
+			<section>
+				<h2 class="section-title">All writing on {page.id}</h2>
+				<PostList posts={related} />
+			</section>
+		)
+	}
+</Base>

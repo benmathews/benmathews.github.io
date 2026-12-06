@@ -1,0 +1,58 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+
+<Base title="OBD2 Scanner privacy policy" description="How the OBD2 Scanner app handles your data.">
+	<p class="eyebrow">OBD2 Scanner</p>
+	<h1>Privacy policy</h1>
+	<p class="lede">Last updated December 5, 2026.</p>
+
+	<h2>What the app collects</h2>
+	<ul>
+		<li>Diagnostic data from your car's OBD-II port, such as sensor readings, trouble codes, and the VIN.</li>
+		<li>Vehicle details, notes, and photos you add.</li>
+		<li>The Google account you sign in with, used only to reach your Drive.</li>
+		<li>An Anthropic API key, if you enter one. It stays on your device.</li>
+	</ul>
+	<p>The app doesn't use your location.</p>
+
+	<h2>Where your data goes</h2>
+	<p>
+		Data stays on your device and in your own Google Drive. The developer runs no servers and receives none of
+		your data.
+	</p>
+	<p>
+		The diagnostic assistant and dashboard generator are optional. They work only after you enter your own
+		Anthropic API key. When you use them, the app sends your question, the relevant vehicle data, and any photos
+		you attach to Anthropic's Claude API, under your API account. Anthropic's handling of that data is covered by
+		its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. Without a key, nothing leaves your
+		device except to your Google Drive.
+	</p>
+
+	<h2>Google account access</h2>
+	<p>
+		When you sign in with Google, the app requests only the <code>drive.file</code> permission. That lets it create,
+		read, and update the files it makes. It cannot see or change any other file in your Drive.
+	</p>
+	<p>
+		The app's use and transfer of information received from Google APIs adheres to the
+		<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+		including the Limited Use requirements.
+	</p>
+
+	<h2>Sharing</h2>
+	<p>
+		The app doesn't sell your data or share it with anyone except as described above. It shows no ads and uses
+		no analytics or crash reporting.
+	</p>
+
+	<h2>Deleting your data</h2>
+	<p>
+		Delete the app's files from Google Drive whenever you like. To remove the app's access, go to
+		<a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> and remove OBD2
+		Scanner.
+	</p>
+
+	<h2>Contact</h2>
+	<p>Questions? Use the <a href="/contact/">contact page</a>.</p>
+</Base>

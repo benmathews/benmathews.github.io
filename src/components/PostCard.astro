@@ -1,0 +1,68 @@
+---
+import { formatDate, readingTime, tagSlug, topicColor, type Post } from '../lib';
+
+interface Props {
+	post: Post;
+}
+const { post } = Astro.props;
+const { title, description, pubDate, tags } = post.data;
+const topic = tags[0];
+---
+
+<article class="post-card card" style={`--c: ${topicColor(topic)}`}>
+	{topic && <a class="tag" href={`/tags/${tagSlug(topic)}/`}>{topic}</a>}
+	<h3><a href={`/blog/${post.id}/`}>{title}</a></h3>
+	{description && <p>{description}</p>}
+	<p class="meta">
+		<time datetime={pubDate.toISOString()}>{formatDate(pubDate, 'short')}</time><span class="dot"
+		></span>{readingTime(post.body)} min read
+	</p>
+</article>
+
+<style>
+	.post-card {
+		position: relative;
+		padding: 1.35rem 1.5rem 1.2rem;
+		transition:
+			transform 0.15s,
+			border-color 0.15s;
+	}
+	.post-card:hover {
+		transform: translateY(-2px);
+		border-color: color-mix(in srgb, var(--c) 45%, var(--rule));
+	}
+	h3 {
+		font-size: 1.4rem;
+		margin: 0.75rem 0 0.45rem;
+	}
+	h3 a {
+		color: var(--text);
+		text-decoration: none;
+	}
+	h3 a::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+	}
+	h3 a:hover {
+		color: var(--c);
+	}
+	.tag {
+		position: relative;
+		z-index: 1;
+	}
+	p {
+		margin: 0 0 0.75rem;
+		color: var(--muted);
+		font-size: 1rem;
+		line-height: 1.6;
+		display: -webkit-box;
+		-webkit-line-clamp: 3;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+	p.meta {
+		margin: 0;
+		font-size: 0.8rem;
+	}
+</style>
